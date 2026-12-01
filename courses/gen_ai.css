@@ -1,0 +1,14 @@
+.video{
+    margin:auto;
+    display:block;
+}
+.heading,a{
+    text-align:center;
+    font-size:50px;
+    color:#034986;
+    text-decoration:none;
+    text-decoration-line:none;
+}
+.heading,a:visited{
+    color:#000000;
+}
