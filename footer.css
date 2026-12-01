@@ -1,0 +1,30 @@
+
+.footer {
+   background:linear-gradient(#00123e, #001b50);
+   color: #fff;
+   border-radius: 10px;
+   padding: 20px;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: space-between;
+   font-family: 'Roboto', sans-serif;
+ }
+ span{
+    color:#20d9e8;
+ }
+ .logo{
+    width: 60px;
+ }
+ .logo1{
+    width: 40px;
+    height: 40px
+ }
+ .footer-section{
+    border-right: 2px solid #009dff;
+    padding-right: 30px;
+    text-align: center;
+}
+.footer-logos-section{
+    display: flex;
+    justify-content: space-between;
+ }
