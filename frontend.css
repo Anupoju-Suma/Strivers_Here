@@ -40,9 +40,7 @@ header{
 }
 
 .whole:hover{
-    background-color: #50f3d2;
-    color: white;
-    border: 1px solid #50f3d2;
+    box-shadow: 0px 0px 10px #000000;
 }
 
 .whole:active{
@@ -55,7 +53,6 @@ header{
     width: 20px;
     height: 20px;
     margin-right: 13px;
-    
 }
 
 .logo{
@@ -73,11 +70,11 @@ nav a{
     color: rgb(5, 24, 109);
     margin: 13px;
     padding: 15px;
-    transition: all 0.5s ease 0s;
+    transition: all 1s ease-in-out 0s;
 }
 
 nav>a:hover{
-    border: 1px solid white;
+    border-width:0px;
     border-radius: 10%;
     background-color: #5ef2d5;
     color: #2083d9;
@@ -152,9 +149,9 @@ mark:hover{
     transition: all 0.5s ease 0s;
 }
 .button2:hover{
-    background-color:#5ef2d5;
+    background-color:rgb(9, 116, 238);
     color:white;
-    border: 2px solid #5ef2d5;
+    border: 2px solid rgb(9, 116, 238);
 }
 .button{
     margin-left: 12vw;
