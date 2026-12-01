@@ -59,6 +59,7 @@ header{
 
 .logo{
     width: 190px;
+    height: 90px;
 }
 
 nav{
@@ -81,20 +82,38 @@ nav a{
 nav>a:hover{
     border-width:0px;
     border-radius: 10%;
-    background-color: #5ef2d5;
+    background-color: #ffffff;
     color: #2083d9;
 }
 
 .hero{
-    background-image: url("https://res.cloudinary.com/pzucgn3s/image/upload/Collaborative_Learning_Study_Scene.png");
+    background-image: url("hero_wide.png");
     background-size: cover;
     height: 700px;
-    color:rgb(5, 24, 109);
+    width: 100%;
+    color:rgb(255, 255, 255);
     display: flex;
     flex-direction: column;
     justify-content: center;
+    place-content: center;
+}
+.hero-heading{
+    font-size: 50px;
+    font-weight:bold;
+    margin-left: 13vw;
+    transition: all 0.5s ease 0s;
+    margin-bottom: 10px;
 }
 
+.hero-para{
+    font-size: 40px;
+    font-weight:bold;
+    margin-left: 13vw;
+    transition: all 0.5s ease 0s;
+    margin-bottom: 20px;
+    font-weight:bold;
+    color:rgb(255, 255, 255)
+}
 .hero h1{
     font-size: 50px;
     margin-left: 13vw;
@@ -102,61 +121,73 @@ nav>a:hover{
 }
 
 .hero p{
-    font-size: 20px;
-    margin-left: 13vw;
+    font-size: 50px;
     transition: all 0.5s ease 0s;
     margin-bottom: 20px;
-    color:rgb(9, 116, 238)
+    font-weight:bold;
+    color:rgb(255, 255, 255)
 }
 
 .hero h1:hover{
-    color:rgb(9, 116, 238);
+    color:rgb(229, 235, 243);
 }
 
 mark{
-    background-color: transparent;
-    color: rgb(9, 116, 238);
+    background-color: #8a9ee0;
+    color: rgb(255, 255, 255);
     font-weight: bold;
     padding: 3px;
     margin-right: 10px;
+    margin-top:10px;
+    margin-bottom:10px;
     border-radius: 7%;
     transition: all 0.5s ease 0s;
 }
 mark:hover{
-    background-color: #50f3d2;
+    background-color: #8a9ee0;
     width: 100px;
     height: 30px;
 }
 
 .button1{
-    background-color:rgb(9, 116, 238);
-    border: 2px solid rgb(9, 116, 238);
-    color:white;
-    width: 150px;
+    background-color:rgb(255, 255, 255);
+    border: 2px solid rgb(255, 255, 255);
+    color:rgb(7, 48, 71);
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
     border-radius: 20px;
-    padding: 10px;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    padding-left: 10px;
+    padding-right: 10px;
     margin: 10px;
     transition: all 0.5s ease 0s;
 }
 .button1:hover{
-    background-color:transparent;
-    color:rgb(9, 116, 238);
-    border: 2px solid rgb(9, 116, 238);
+      background-color:#034986;
+    color:white;
+    border: 2px solid #034986;
 }
 .button2{
-    background-color:transparent;
-    color:rgb(9, 116, 238);
-    border: 2px solid rgb(9, 116, 238);
-    width: 130px;
+     background-color:rgb(255, 255, 255);
+    border: 2px solid rgb(255, 255, 255);
+    color:rgb(7, 48, 71);
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
     border-radius: 20px;
-    padding: 10px;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    padding-left: 10px;
+    padding-right: 10px;
     margin: 10px;
     transition: all 0.5s ease 0s;
 }
 .button2:hover{
-    background-color:rgb(9, 116, 238);
+    background-color:#034986;
     color:white;
-    border: 2px solid rgb(9, 116, 238);
+    border: 2px solid #034986;
 }
 .button{
     margin-left: 12vw;
@@ -198,17 +229,22 @@ summary{
     place-content:center;
     
 }
-.courses-heading{
+#courses-heading{
+    color:#034986;
+    font-size:50px;
+    font-weight:bold;
+    margin-top:50px;
     text-align:center;
-    font-size:30px;
+
     margin-top:50px;
     
 }
 .courses-para{
     text-align:center;
-    font-size:20px;
+    font-size:25px;
     margin-top:10px;
     margin-bottom:40px;
+    color:rgb(13, 13, 66);
 }
 .rest_of_the_cards{
      display:flex;
@@ -217,9 +253,13 @@ summary{
     place-content:center;
 }
 
-.course-name{
+.course-name,a{
     text-align:center;
-   ;
+    color:#034986;
+    text-decoration:none;
+}
+.course-name,a:visited{
+    color:#000000;
 }
 .course-description{
     text-align:center;
