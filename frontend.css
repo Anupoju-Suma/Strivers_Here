@@ -16,6 +16,41 @@ header{
     background-color: rgb(255, 255, 255);
 }
 
+.whole{
+    border: 1px solid rgb(185, 213, 246);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    padding: -10px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    position:fixed;
+    top: 85%;
+    left: 92%;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    transition: all 0.5s ease 0s;
+}
+
+.whole img{
+    width: 30px;
+    height: 30px;
+    margin-top: 10px;
+}
+
+.whole:hover{
+    background-color: #50f3d2;
+    color: white;
+    border: 1px solid #50f3d2;
+}
+
+.whole:active{
+    background-color: #ffffff;
+    color: white;
+    border: 1px solid #50f3d2;
+}
+
 .icon{
     width: 20px;
     height: 20px;
