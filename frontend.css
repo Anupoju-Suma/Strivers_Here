@@ -1,5 +1,5 @@
 *{
-    font-family: Roboto, sans-serif;
+    font-family: "verdana", sans-serif;
     box-sizing: border-box;
 
 }
@@ -10,13 +10,14 @@ header{
     align-items: center;
     padding: 10px;
     position: fixed;
+    height:100px;
     top: 0;
     left: 0;
     right: 0;
     background-color: rgb(255, 255, 255);
 }
 
-.whole{
+#whole{
     border: 1px solid rgb(185, 213, 246);
     width: 50px;
     height: 50px;
@@ -33,17 +34,17 @@ header{
     transition: all 0.5s ease 0s;
 }
 
-.whole img{
+#whole img{
     width: 30px;
     height: 30px;
     margin-top: 10px;
 }
 
-.whole:hover{
+#whole:hover{
     box-shadow: 0px 0px 10px #000000;
 }
 
-.whole:active{
+#whole:active{
     background-color: #ffffff;
     color: white;
     border: 1px solid #50f3d2;
@@ -53,6 +54,7 @@ header{
     width: 20px;
     height: 20px;
     margin-right: 13px;
+   
 }
 
 .logo{
@@ -63,12 +65,15 @@ nav{
     display: flex;
     justify-content: space-between;
     margin-right: 20px;
+    gap:10px;
 }
 
 nav a{
     text-decoration: none;
+    align-items:center;
     color: rgb(5, 24, 109);
-    margin: 13px;
+    margin-top: 20px;
+    margin-bottom:30px;
     padding: 15px;
     transition: all 1s ease-in-out 0s;
 }
@@ -127,7 +132,7 @@ mark:hover{
     background-color:rgb(9, 116, 238);
     border: 2px solid rgb(9, 116, 238);
     color:white;
-    width: 130px;
+    width: 150px;
     border-radius: 20px;
     padding: 10px;
     margin: 10px;
@@ -157,4 +162,66 @@ mark:hover{
     margin-left: 12vw;
     display: flex;
     align-items: center;
+}
+/*Above is the Css code for the Home page on 30/11/2026 (Gowtham)*/
+/*Below is the Css code for the Courses page on 01/12/2026  (Suma) */
+
+
+summary{
+    text-align:center;
+    margin-top:40px;
+    margin-bottom:40px;
+  
+}
+
+.card1{
+    height: 450px;
+    width: 420px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    
+}
+.course-image{
+    height:290px;
+    width:100%;
+    margin:0px;
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+   
+}
+
+.courses-cards-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    place-content:center;
+    
+}
+.courses-heading{
+    text-align:center;
+    font-size:30px;
+    margin-top:50px;
+    
+}
+.courses-para{
+    text-align:center;
+    font-size:20px;
+    margin-top:10px;
+    margin-bottom:40px;
+}
+.rest_of_the_cards{
+     display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    place-content:center;
+}
+
+.course-name{
+    text-align:center;
+   ;
+}
+.course-description{
+    text-align:center;
+    
 }
