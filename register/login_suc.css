@@ -21,20 +21,20 @@
     padding: 20px;
 }
 div:hover{
-    background-color: rgba(255, 255, 255, 0.8);
+    background-color: rgba(0, 0, 0, 0.8);
     border-radius: 10px;
     padding: 20px;
-    transition: all 0.5s linear;
+    transition: all 0.5s ease-in-out;
 }
 
 .heading {
-    color: #000000;
+    color: #ffffff;
     font-size: 2.5rem;
     margin-bottom: 15px;
 }
 
 .para {
-    color: #000000;
+    color: #ffffff;
     font-size: 1.2rem;
     margin-bottom: 30px;
 }
@@ -42,8 +42,8 @@ div:hover{
 .button {
     display: inline-block;
     padding: 12px 28px;
-    background-color: #000000;
-    color: #ffffff;
+    background-color: #ffffff;
+    color: #000000;
     text-decoration: none;
     border-radius: 5px;
     font-weight: bold;
