@@ -1,0 +1,126 @@
+.login-body {
+    background-image: url("https://thumbs.dreamstime.com/b/educational-background-design-featuring-books-globe-light-bulb-plant-science-tools-blank-space-text-showcases-427686590.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: "Roboto", sans-serif;
+    padding: 20px;
+}
+
+.heading {
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin-top: 40px;
+}
+
+.heading:hover {
+    color: #f6de74;
+    transition: all 0.5s linear;
+}
+
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto;
+    width: 80%;
+    gap: 30px;
+}
+
+
+.signup, .login {
+    width: 50%;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 15px lightgray;
+    margin:20px;
+}
+
+
+.signup {
+    background-color:#6050f3 ;
+    color: white;
+}
+
+
+.login {
+    background-color: rgb(97, 120, 223);
+    color: rgb(5, 24, 109);
+}
+
+h2 {
+    text-align: center;
+}
+
+.signup p, .login p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.input-box p {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.input-box input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    border-radius: 25px;
+    border: none;
+    background-color: #50f3d2;
+    color: rgb(5, 24, 109);
+    font-weight: bold;
+    transition: all 0.5s;
+}
+
+.login .button {
+    background-color: rgb(5, 24, 109);
+    color: white;
+}
+
+.button:hover {
+    background-color: white;
+    color: rgb(5, 24, 109);
+    transform: scale(1.05);
+}
+
+
+.forgot {
+    display: block;
+    text-align: right;
+    color: rgb(5, 24, 109);
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.forgot:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+
+    .main-container {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .signup, .login {
+        width: 85%;
+    }
+
+}
