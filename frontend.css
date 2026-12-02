@@ -1,8 +1,6 @@
 *{
     font-family: "verdana", sans-serif;
     box-sizing: border-box;
-   
-
 }
 
 header{
@@ -16,7 +14,7 @@ header{
     left: 0;
     right: 0;
     background-color: rgb(255, 255, 255);
-    z-index:1
+    z-index: 1;
 }
 
 #whole{
@@ -24,14 +22,13 @@ header{
     width: 50px;
     height: 50px;
     border-radius: 50%;
-    padding: -10px;
     text-align: center;
     background-color: rgb(255, 255, 255);
     position:fixed;
-    top: 85%;
-    left: 92%;
-    right: 0;
-    bottom: 0;
+    top: auto;
+    left: auto;
+    right: 20px;
+    bottom: 20px;
     z-index: 1;
     
     transition: all 0.5s ease 0s;
@@ -59,7 +56,7 @@ header{
     margin-right: 13px;
 }
 
-.logo{
+.mlogo{
     width: 190px;
     height: 70px;
     
@@ -78,7 +75,7 @@ nav{
     text-decoration: none;
     font-weight: bold;
     color:#0a0a0a;
-      text-shadow: 1px 1px 2px rgb(255, 255, 255);
+    text-shadow: 1px 1px 2px rgb(255, 255, 255);
     font-size: 18px;
     margin-top: 20px;
     margin-bottom:30px;
@@ -95,6 +92,7 @@ nav>a:hover{
 }
 
 .hero{
+    margin-top: 80px;
     background-image: url("hero_wide.png");
     background-size: cover;
     height: 900px;
@@ -182,10 +180,7 @@ mark:hover{
     height: 50px;
     font-size: 20px;
     border-radius: 20px;
-    padding-top: 20px;
-    padding-bottom: 40px;
-    padding-left: 10px;
-    padding-right: 10px;
+    padding: 10px;
     margin: 10px;
     transition: all 0.5s ease 0s;
 }
@@ -202,10 +197,7 @@ mark:hover{
     height: 50px;
     font-size: 20px;
     border-radius: 20px;
-    padding-top: 20px;
-    padding-bottom: 40px;
-    padding-left: 10px;
-    padding-right: 10px;
+    padding: 10px;
     margin: 10px;
     transition: all 0.5s ease 0s;
 }
@@ -219,6 +211,139 @@ mark:hover{
     display: flex;
     align-items: center;
 }
+
+/* Tablet Main Page */
+@media screen and (max-width: 768px) {
+    header {
+        height: 70px;
+        padding: 8px;
+    }
+
+    .mlogo {
+        width: 140px;
+        height: 55px;
+    }
+
+    nav {
+        gap: 2px;
+        margin-right: 5px;
+    }
+
+    .nav-link {
+        font-size: 14px;
+        padding: 8px;
+        margin: 0;
+    }
+
+    .hero {
+        margin-top: 70px;
+        height: 650px;
+        background-position: center center;
+        background-size: cover;
+    }
+
+    .hero-heading {
+        font-size: 48px;
+        width: 70%;
+        height: auto;
+    }
+
+    .hero-para,
+    .hero p {
+        font-size: 30px;
+    }
+
+    .button {
+        margin-left: 5vw;
+        justify-content: center;
+    }
+}
+
+/* Mobile Main Page*/
+@media screen and (max-width: 480px) {
+    header {
+        height: auto;
+        min-height: 65px;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 8px;
+    }
+
+    .mlogo {
+        width: 120px;
+        height: 45px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2px;
+        margin: 0;
+    }
+
+    .nav-link {
+        font-size: 12px;
+        padding: 6px;
+        margin: 0;
+    }
+
+    .hero {
+        margin-top: 105px;
+        height: 500px;
+        background-position: center center;
+        background-size: cover;
+        padding: 15px;
+    }
+
+    .hero-heading {
+        font-size: 32px;
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+        padding: 5px;
+    }
+
+    .hero-para,
+    .hero p {
+        font-size: 20px;
+        margin-left: 5px;
+    }
+
+    .button {
+        margin-left: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .button1,
+    .button2 {
+        width: 130px;
+        height: 42px;
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    mark {
+        padding: 6px;
+        font-size: 13px;
+    }
+
+    #whole {
+        width: 42px;
+        height: 42px;
+        right: 12px;
+        bottom: 12px;
+    }
+
+    #whole img {
+        width: 25px;
+        height: 25px;
+        margin-top: 7px;
+    }
+}
+
+
 /*Above is the Css code for the Home page on 30/11/2026 (Gowtham)*/
 /*Below is the Css code for the Courses page on 01/12/2026  (Suma) */
 
@@ -231,8 +356,8 @@ summary{
 }
 
 .card1{
-    height: 470px;
-    width: 520px;
+    height: 450px;
+    width: 475px;
     border: 0px;
     border-radius: 15px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
@@ -248,7 +373,6 @@ summary{
     box-shadow: 0 4px 10px rgb(0, 0, 0);
     transition: all 0.3s ease-in;
     z-index:0;
-
 }
 .course-image{
     height:310px;
@@ -256,7 +380,6 @@ summary{
     margin:0px;
     border-top-right-radius: 15px;
     border-top-left-radius: 15px;
-
    
 }
 
@@ -273,7 +396,6 @@ summary{
     font-weight:bold;
     margin-top:50px;
     text-align:center;
-    
     margin-top:50px;
     
 }
@@ -291,27 +413,27 @@ summary{
     place-content:center;
 }
 
-.course-name,a{
-    text-align:center;
-    color:#030529;
-    text-decoration:none;
-    transition:color;
-   
+.card1 a{
+    text-align: center;
+    color: #030529;
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
-.course-name,a:visited{
-    color:#252f5c;
+.card1 a:visited{
+    color: #252f5c;
 }
-.course-name,a:hover{
-    color:#074983;
-    text-decoration:none;
-     text-shadow: 2px 2px 4px rgba(22, 25, 247, 0.5);
+.card1 a:hover{
+    color: #074983;
+    text-decoration: none;
+    text-shadow: 2px 2px 4px rgba(22, 25, 247, 0.5);
 }
 .course-description{
-    text-align:center;
-    color:#030529;
-    font-size:18px;
-    transition:color;
-    
+    text-align: center;
+    color: #030529;
+    font-size: 18px;
+    transition: color 0.3s ease;
+    white-space: normal;
+    margin: 10px;
 }
 .course-description:hover{
     color:#042038;
@@ -325,6 +447,7 @@ summary:hover{
     color:#777171;
     text-decoration:underline;
 }
+
 
 .card{
     height: 250px;
@@ -355,20 +478,77 @@ summary:hover{
 }
 .main{
     display:flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     gap: 20px;
     justify-content: center;
 
 }
 
-.card2{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 20px;
-    width: 50px;
+/* Tablet Courses*/
+@media screen and (max-width: 768px) {
+    .card1 {
+        width: 45%;
+        height: auto;
+    }
 
+    .course-image {
+        height: 230px;
+    }
+
+    #courses-heading {
+        font-size: 38px;
+    }
+
+    .courses-para {
+        font-size: 20px;
+    }
+
+    .card {
+        width: 260px;
+    }
 }
+
+/* Mobile Courses */
+@media screen and (max-width: 480px) {
+    .card1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .course-image {
+        height: 200px;
+    }
+
+    #courses-heading {
+        font-size: 28px;
+    }
+
+    .courses-para {
+        font-size: 16px;
+    }
+
+    .course-description {
+        font-size: 15px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+    }
+
+    .img {
+        width: 120px;
+        height: 120px;
+    }
+
+    summary {
+        font-size: 16px;
+    }
+}
+
+
+
+
 .h1{
     text-align: center;
     color: #030529;
@@ -534,4 +714,360 @@ summary:hover{
 .para{
     color:#030529;
     font-size:20px;
+}
+
+
+/* Tablet About Us */
+@media screen and (max-width: 768px) {
+
+    .h1 {
+        font-size: 38px;
+    }
+
+    .our-mission {
+        padding: 30px;
+        font-size: 20px;
+        background-position: center;
+    }
+
+    .our-mission p {
+        width: 90%;
+    }
+
+    .our-mission > div {
+        padding-left: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .our-mission .transforming-careers {
+        width: 220px;
+    }
+
+    .patners {
+        gap: 25px;
+        padding: 15px;
+    }
+
+    .why-choose-us {
+        padding: 30px 20px;
+    }
+
+    .features {
+        gap: 20px;
+    }
+
+    .feature {
+        width: 220px;
+    }
+
+    .learning-stages {
+        padding: 30px 20px;
+    }
+
+    .learning-stages h2 {
+        font-size: 38px;
+    }
+
+    .process-container {
+        gap: 20px;
+    }
+
+    .process-card {
+        width: 220px;
+        font-size: 18px;
+    }
+
+    .para {
+        font-size: 18px;
+    }
+}
+
+
+
+/* Mobile About Us */
+@media screen and (max-width: 480px) {
+
+    .h1 {
+        font-size: 28px;
+    }
+
+    .our-mission {
+        padding: 20px;
+        font-size: 16px;
+        min-height: auto;
+        background-position: center;
+    }
+
+    .our-mission p {
+        width: 100%;
+    }
+
+    .our-mission > div {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 0;
+        gap: 15px;
+    }
+
+    .our-mission .transforming-careers {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .our-hairing-patners {
+        margin: 25px 0;
+    }
+
+    .patners {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .patners .patner-card img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .patner-card h3 {
+        font-size: 16px;
+    }
+
+    .why-choose-us {
+        padding: 25px 15px;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .feature {
+        width: 100%;
+    }
+
+    .learning-stages {
+        padding: 25px 15px;
+    }
+
+    .learning-stages h2 {
+        font-size: 28px;
+    }
+
+    .learning-intro {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .process-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .process-card {
+        width: 100%;
+        min-height: auto;
+        font-size: 16px;
+    }
+
+    .process-card h3 {
+        font-size: 18px;
+    }
+
+    .process-card p {
+        font-size: 15px;
+    }
+
+    .number {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .para {
+        font-size: 16px;
+    }
+}
+
+
+/*Above is the Css code for the About page on 02/12/2026 (Trissaptha's)*/
+/*Below is the Css code for the footer page on 01/12/2026  (Venkatesh) */
+
+
+.footer {
+    background-color: #030529;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 35px 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    font-family: "Roboto", sans-serif;
+}
+
+.f-here {
+    color: #50f3d2;
+    background-color: #034986;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.logo {
+    width: 60px;
+}
+
+.logo1 {
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+    transition: transform 0.3s ease;
+}
+
+.logo1:hover {
+    transform: scale(1.2);
+}
+
+.footer-section {
+    border-right: 2px solid #2083d9;
+    padding-right: 30px;
+    text-align: center;
+}
+
+.footer-section h2 {
+    color: #50f3d2;
+}
+
+.footer-section p {
+    color: #e0e7ff;
+    transition: color 0.3s ease;
+}
+
+.footer-section p:hover {
+    color: #50f3d2;
+}
+
+.footer-logos-section {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.footer-logos-section div {
+    width: 100px;
+    min-height: 120px;
+    background-color: #034986;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(80, 243, 210, 0.2);
+    transition: all 0.3s ease;
+}
+
+.footer-logos-section div:hover {
+    background-color: #2083d9;
+    transform: translateY(-5px);
+}
+
+.footer > div:last-child h1 {
+    color: #50f3d2;
+}
+
+.footer > div:last-child p {
+    color: #e0e7ff;
+}
+
+/* Tablets Footer*/
+@media screen and (max-width: 768px) {
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 30px 20px;
+        gap: 25px;
+    }
+
+    .footer-section {
+        width: 100%;
+        border-right: none;
+        border-bottom: 2px solid #2083d9;
+        padding: 0 0 20px;
+    }
+
+    .footer-logos-section {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .footer-logos-section div {
+        width: 120px;
+        min-height: 110px;
+    }
+
+    .footer > div:last-child {
+        text-align: center;
+        width: 100%;
+    }
+
+    .logo1 {
+        margin: 8px;
+    }
+}
+
+
+/* Mobile Footer */
+@media screen and (max-width: 480px) {
+
+    .footer {
+        padding: 25px 15px;
+        gap: 20px;
+    }
+
+    .footer-section {
+        padding-bottom: 15px;
+    }
+
+    .footer-section h2 {
+        font-size: 20px;
+    }
+
+    .footer-section p {
+        font-size: 14px;
+    }
+
+    .footer-logos-section {
+        gap: 8px;
+    }
+
+    .footer-logos-section div {
+        width: 90px;
+        min-height: 100px;
+        margin: 5px;
+        padding: 8px;
+    }
+
+    .footer-logos-section div p {
+        font-size: 12px;
+    }
+
+    .footer > div:last-child h1 {
+        font-size: 24px;
+    }
+
+    .footer > div:last-child p {
+        font-size: 14px;
+    }
+
+    .logo1 {
+        width: 32px;
+        height: 32px;
+    }
 }
