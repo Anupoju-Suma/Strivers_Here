@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Strivers Here</title>
         <link rel="stylesheet" href="frontend.css">
     </head>
     <body>
         <!--Initial code for the Home page (30/11/2026)-->
         <article>
             <header>
-                <a href="#hero"><img src = "logo.png" alt = "Course Logo" class = "logo"/></a>
+                <a href="#hero"><img src = "logo.png" alt = "Course Logo" class = "mlogo"/></a>
                 <nav class = "nav">
                     <a href = "#hero" class="nav-link"><img src = "https://img.icons8.com/?size=100&id=73&format=png&color=000000" class = "icon"/>Home</a>
                     <a href = "#c" class="nav-link"><img src = "https://img.icons8.com/?size=100&id=50900&format=png&color=000000" class = "icon"/>Courses</a>
@@ -22,10 +25,12 @@
             <section class = "hero" id="hero">
                
                 <h1 class="hero-heading">Your Path to<br><span>Better Future</span></h1>
-                 <div class="hero-para-container">
-                    <p class="hero-para">With our<br><mark>expert-led courses</mark></p>
-                <section class="button"><button class="button1">Explore Courses</button><button class="button2">Join Now</button>
-                </div></section>
+                <div class="hero-para-container">
+                    <div class="button">
+                        <button class="button1" type="button">Explore Courses</button>
+                        <button class="button2" type="button">Join Now</button>
+                    </div>
+                </div>
             </section>
             
             <!---Courses page code (01/12/26)-->
@@ -34,62 +39,42 @@
                <p class="courses-para">Here are our expert-led courses designed to enhance your learning experience.</p>
                <section class="courses-cards-container">
                     <div class="card1">
-                        <a href="courses/gen_ai.html" target="_blank"><img src="gen_ai.png" alt="course1" class="course-image"/></a>
+                        <a href="courses/gen_ai.html" target="_blank"><img src="gen_ai.png" alt="Course image" class="course-image"/></a>
                         <a href="courses/gen_ai.html" target="_blank"><h2 class="course-name">Gen AI Engineer</h2></a>
-                        <a href="https://en.wikipedia.org/wiki/Generative_AI" target="_blank"><pre class="course-description">Hello World!,I'm Chitti.c</pre></a>   
+                        <a href="https://en.wikipedia.org/wiki/Generative_AI" target="_blank"><p class="course-description">Hello World!,I'm Chitti.c</p></a>   
                     </div>
                       <div class="card1">
-                        <a href="courses/full_stack.html" target="_blank"><img src="full_stack.png" alt="course1" class="course-image"/></a>
+                        <a href="courses/full_stack.html" target="_blank"><img src="full_stack.png" alt="Course image" class="course-image"/></a>
                          <a href="courses/full_stack.html" target="_blank"><h2 class="course-name">Full Stack Developer with GenAI</h2></a>
-                         <a href="https://en.wikipedia.org/wiki/Solution_stack#Full-stack_developer" target="_blank"><pre class="course-description">And this!! is the future now.</pre></a>
+                         <a href="https://en.wikipedia.org/wiki/Solution_stack#Full-stack_developer" target="_blank"><p class="course-description">And this!! is the future now.</p></a>
                     </div>
                       <div class="card1">
-                        <a href="courses/software.html" target="_blank"><img src="software.png" alt="course1" class="course-image"/></a>
+                        <a href="courses/software.html" target="_blank"><img src="software.png" alt="Course image" class="course-image"/></a>
                         <a href="courses/software.html" target="_blank"><h2 class="course-name">Software Developer Engineer</h2></a>
-                        <a href="https://simple.wikipedia.org/wiki/Software_developer" target="_blank"><pre class="course-description">OOPS!!</pre></a>
+                        <a href="https://simple.wikipedia.org/wiki/Software_developer" target="_blank"><p class="course-description">OOPS!!</p></a>
                     </div>
                     </section>
                     <details>
                         <summary>Show More</summary>
                         <div class="rest_of_the_cards">
                       <div class="card1">
-                        <a href="courses/machine.html" target="_blank"><img src="data_scientist.png" alt="course1" class="course-image"/></a></a>
+                        <a href="courses/machine.html" target="_blank"><img src="data_scientist.png" alt="Data Scientist course" class="course-image"/></a>
                         <a href="courses/machine.html" target="_blank"><h2 class="course-name">Data Scientist & Machine Learning Engineer</h2></a>
-                        <a href="https://en.wikipedia.org/wiki/Machine_learning" target="_blank"><pre class="course-description">Something is fishy!</pre></a>
+                        <a href="https://en.wikipedia.org/wiki/Machine_learning" target="_blank"><p class="course-description">Something is fishy!</p></a>
                     </div>
-                      <div class="card1">
-                         <a href="courses/analyst.html" target="_blank"><a href="#"><img src="data_analyst.png" alt="course1" class="course-image"/></a></a>
-                         <a href="courses/analyst.html" target="_blank"><div class="card-content"><h2 class="course-name">Data & Business Analyst</h2></a>
-                        <a href="https://en.wikipedia.org/wiki/Business_analyst" target="_blank"><pre class="course-description">Let's postmurder the data!</pre></a></div>
-                    </div>
-                      <div class="card1">
-                        <a href="courses/cloud.html" target="_blank"><img src="cloud.png" alt="course1" class="course-image"/></a>
-                        <a href="courses/cloud.html" target="_blank"><div class="card-content"><h2 class="course-name">Cloud Computing & DevOps Engineer</h2></a>
-                        <a href="https://simple.wikipedia.org/wiki/Cloud_computing" target="_blank"><pre class="course-description">Cloud + Computer</pre></a></div>
+                      
+                     <div class="card1">
+                        <a href="courses/testing.html" target="_blank"><img src="testing.png" alt="Software Testing course" class="course-image"/></a>
+                        <a href="courses/testing.html" target="_blank"><h2 class="course-name">Software Testing & QA Automation Engineer</h2></a>
+                        <a href="https://en.wikipedia.org/wiki/Software_testing" target="_blank"><p class="course-description">Testing future guys!!! </p></a>
                     </div>
                      <div class="card1">
-                        <a href="courses/testing.html" target="_blank"><a href="courses/testing.html" target="_blank"><img src="testing.png" alt="course1" class="course-image"/></a></a>
-                        <a href="courses/testing.html" target="_blank"><div class="card-content"><h2 class="course-name">Software Testing & QA Automation Engineer</h2>
-                        <a href="https://en.wikipedia.org/wiki/Software_testing" target="_blank"><pre class="course-description">Testing future guys!!! </pre></a></div>
+                        <a href="courses/cybersecurity.html" target="_blank"><img src="ethical.png" alt="Course image" class="course-image"/></a>
+                        <a href="courses/cybersecurity.html" target="_blank"><h2 class="course-name">Cybersecurity & Ethical Hacking Specialist</h2></a>
+                        <a href="https://simple.wikipedia.org/wiki/Cybersecurity" target="_blank"><p class="course-description">Let me hack system!!!</p></a>
                     </div>
-                     <div class="card1">
-                        <a href="courses/cybersecurity.html" target="_blank"><img src="ethical.png" alt="course1" class="course-image"/></a>
-                        <a href="courses/cybersecurity.html" target="_blank"><div class="card-content"><h2 class="course-name">Cybersecurity & Ethical Hacking Specialist</h2></a>
-                        <a href="https://simple.wikipedia.org/wiki/Cybersecurity" target="_blank"><pre class="course-description">Let me hack system!!!</pre></a></div>
-                    </div>
-                     <div class="card1">
-                        <a href="courses/mobile.html" target="_blank"><img src="mobile.png" alt="course1" class="course-image"/></a>
-                         <a href="courses/mobile.html" target="_blank"><div class="card-content"><h2 class="course-name">Mobile App Developer</h2></a>
-                        <a href="https://en.wikipedia.org/wiki/Mobile_app" target="_blank"><pre class="course-description">Occupied with mobiles guys!!!</pre></a></div>
-                        </div>
-                         <div class="card1">
-                        <a href="courses/uiux.html" target="_blank"><img src="uiux.png" alt="course1" class="course-image"/></a>
-                        <a href="courses/uiux.html" target="_blank"><div class="card-content"><h2 class="course-name">UI/UX  Product Designer</h2></a>
-                        <a href="https://en.wikipedia.org/wiki/User_interface_design" target="_blank"><pre class="course-description">Design with Brain, deploy on Screens</pre></a></div>
-                        </div>
                         </div>
                     </details>
-                    </div>
                </section>
         </article>
 
@@ -171,6 +156,7 @@
      <article class="card">
         <img src="https://res.cloudinary.com/i4u2cwla/image/upload/v1796148993/WhatsApp_Image_2026-12-01_at_3.27.42_PM.jpg" alt="user image" class="img" />
         <p class="para">Charlotte Brown</p>
+    </article>
       
     </div>
 
@@ -184,13 +170,10 @@
             <img src="https://res.cloudinary.com/i4u2cwla/image/upload/v1796148993/WhatsApp_Image_2026-12-01_at_3.27.43_PM_1.jpg" alt="user image" class="img" />
             <p class="para">Jack Anderson</p>
         </article>
-
-    <div class="main">
         <article class="card">
             <img src="https://res.cloudinary.com/i4u2cwla/image/upload/v1796148993/WhatsApp_Image_2026-12-01_at_3.27.43_PM.jpg" alt="user image" class="img" />
             <p class="para">Ethan Taylor</p>
         </article>
-
     </div>
     </section>
 
@@ -222,7 +205,7 @@
             <article class="process-card">
                 <div class="number">1</div>
                 <h3>Choose Your Course</h3>
-                <p class="para">Select a coursse based on your interests and career goals</p>
+                <p class="para">Select a course based on your interests and career goals</p>
             </article>
 
         <article class="process-card">
@@ -243,6 +226,54 @@
 
         </div>
 
+
+    <!---Footer Page code (01/12/26)-->
     </section>
+    <div class="footer">
+            <div class="footer-section">
+                <img src = "https://img.icons8.com/?size=100&id=2ulRVZLPDP4s&format=png&color=000000" alt = "EduTech Logo" class = "logo">
+                <h1>Strivers<span class = "f-here">Here</span></h1>
+                <p>Empowering learners with innovation education interactive courses and a brighter future</p>
+                <div class="footer-logos-section"> 
+                <div>
+                    <img src = "https://img.icons8.com/?size=100&id=eoReSiKCoyw3&format=png&color=000000" alt = "book Logo" class = "logo">
+                    <p>Learn Anywhere</p>
+                </div>
+                <div>
+                    <img src = "https://img.icons8.com/?size=100&id=59881&format=png&color=000000" alt = "Grow Logo" class = "logo">
+                    <p>Grow Your Skills</p>
+                </div>
+                <div>
+                    <img src = "https://img.icons8.com/?size=100&id=9762&format=png&color=000000" alt = "linkedin Logo" class = "logo">
+                    <p>Build a Better Career</p>
+                </div>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h2>Quick Links</h2>
+                <p>Home</p>
+                <p>Courses</p>
+                <p>About Us</p>
+                <p>Resources</p>
+                <p>Contact Us</p>
+            </div>
+            <div class="footer-section">
+                <h2>Support</h2>
+                <p>Help Center</p>
+                <p>FAQs</p>
+                <p>Terms of Service</p>
+                <p>Privacy Policy</p>
+                <p>Refund Policy</p>
+                <p>Site Map</p>
+            </div>
+            <div>
+                <h1>Join Us</h1>
+                <p>Get the latest updates courses and offers.</p>
+                <img src = "https://img.icons8.com/?size=100&id=9a46bTk3awwI&format=png&color=000000" alt = "youtube Logo" class = "logo1">
+                <img src = "https://img.icons8.com/?size=100&id=13963&format=png&color=000000" alt = "twitter Logo" class = "logo1">
+                <img src = "https://img.icons8.com/?size=100&id=Xy10Jcu1L2Su&format=png&color=000000" alt = "instagram Logo" class = "logo1">
+                <img src = "https://img.icons8.com/?size=100&id=13930&format=png&color=000000" alt = "linkedin Logo" class = "logo1">
+            </div>
+            </div>
     </body>
 </html>
