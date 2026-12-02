@@ -11,11 +11,12 @@ header{
     align-items: center;
     padding: 10px;
     position: fixed;
-    height:100px;
+    height:80px;
     top: 0;
     left: 0;
     right: 0;
     background-color: rgb(255, 255, 255);
+    z-index:1
 }
 
 #whole{
@@ -32,6 +33,7 @@ header{
     right: 0;
     bottom: 0;
     z-index: 1;
+    
     transition: all 0.5s ease 0s;
 }
 
@@ -59,7 +61,8 @@ header{
 
 .logo{
     width: 190px;
-    height: 90px;
+    height: 70px;
+    
 }
 
 nav{
@@ -74,7 +77,8 @@ nav{
     align-items: center;
     text-decoration: none;
     font-weight: bold;
-    color:#0d3f6b;
+    color:#0a0a0a;
+      text-shadow: 1px 1px 2px rgb(255, 255, 255);
     font-size: 18px;
     margin-top: 20px;
     margin-bottom:30px;
@@ -85,17 +89,20 @@ nav{
 nav>a:hover{
     border-width:0px;
     border-radius: 5px;
-     background-color:rgb(130, 133, 134);
-    color:#ffffff;
+   
+    color:#1b096d;
     text-decoration: none;
 }
 
 .hero{
     background-image: url("hero_wide.png");
     background-size: cover;
-    height: 700px;
+    height: 900px;
     width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
     color:rgb(255, 255, 255);
+    
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -106,11 +113,16 @@ nav>a:hover{
     font-weight:bold;
      display: flex;
     flex-direction: column;
-   
+     text-shadow: 1px 1px 2px rgb(255, 255, 255);
     align-items:start;
-    margin-left: 5vw;
+    margin-left: 2vw;
+    border-radius: 40px;
+    color:white;
+    height:200px;
+    width:35%;
     transition: all 0.5s ease 0s;
     margin-bottom: 10px;
+    padding:10px;
 }
 
 .hero-para{
@@ -131,9 +143,10 @@ nav>a:hover{
 .hero p{
     font-size: 50px;
     transition: all 0.5s ease 0s;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
     font-weight:bold;
     color:rgb(255, 255, 255)
+
 }
 
 .hero h1:hover{
@@ -141,14 +154,15 @@ nav>a:hover{
 }
 
 mark{
-    background-color: #8a9ee0;
+    background-color: #67696e;
     color: rgb(255, 255, 255);
     font-weight: bold;
-    padding: 3px;
+    padding: 10px;
+
     margin-right: 10px;
-    margin-top:10px;
+    margin-top:20px;
     margin-bottom:10px;
-    border-radius: 7%;
+    border-radius: 10px;
     transition: all 0.5s ease 0s;
 }
 mark:hover{
@@ -217,32 +231,32 @@ summary{
 }
 
 .card1{
-    height: 450px;
-    width: 420px;
+    height: 470px;
+    width: 520px;
     border: 0px;
     border-radius: 15px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     transition: all 0.3s ease-in-out;
-    background-color: rgb(255, 255, 255);
-    
+    background-color: rgb(255, 255, 255);  
 }
 .Courses{
- background-image:radial-gradient(circle, rgb(153, 173, 229) 0%,#080a7e);
+ background-image:radial-gradient(circle, rgb(190, 186, 238) 0%,#ffffff);
  padding:18px;
 }
 .card1:hover{
     transform: translateY(-5px);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    transition: all 0.3s ease-in-out;
-    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgb(0, 0, 0);
+    transition: all 0.3s ease-in;
+    z-index:0;
 
 }
 .course-image{
-    height:290px;
+    height:310px;
     width:100%;
     margin:0px;
     border-top-right-radius: 15px;
     border-top-left-radius: 15px;
+
    
 }
 
@@ -254,12 +268,12 @@ summary{
     
 }
 #courses-heading{
-    color:#ffffff;
+    color:#030529;
     font-size:50px;
     font-weight:bold;
     margin-top:50px;
     text-align:center;
-
+    
     margin-top:50px;
     
 }
@@ -268,7 +282,7 @@ summary{
     font-size:25px;
     margin-top:10px;
     margin-bottom:40px;
-    color:rgb(238, 238, 250);
+    color:rgb(14, 14, 65);
 }
 .rest_of_the_cards{
      display:flex;
@@ -279,25 +293,35 @@ summary{
 
 .course-name,a{
     text-align:center;
-    color:#034986;
+    color:#030529;
     text-decoration:none;
+    transition:color;
+   
 }
 .course-name,a:visited{
-    color:#000000;
+    color:#252f5c;
 }
 .course-name,a:hover{
-    color:#034986;
-    text-decoration:underline;
+    color:#074983;
+    text-decoration:none;
+     text-shadow: 2px 2px 4px rgba(22, 25, 247, 0.5);
 }
 .course-description{
     text-align:center;
+    color:#030529;
+    font-size:18px;
+    transition:color;
     
 }
+.course-description:hover{
+    color:#042038;
+    text-decoration:none;
+}
 summary{
-color:#ffffff;
+  color:#0f0f0f;
 font-size:20px;
 }
 summary:hover{
-    color:#ebdddd;
+    color:#777171;
     text-decoration:underline;
 }
