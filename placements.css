@@ -201,7 +201,14 @@ nav > a:hover {
 .student-card p {
     margin: 10px;
 }
-
+.student-success-video{
+   text-align:center;
+}
+.success-video{
+    height: 500px;
+    width: 60%;
+    
+}
 .student-card h3:last-child {
     color: #034986;
 }
