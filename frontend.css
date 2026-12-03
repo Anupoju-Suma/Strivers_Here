@@ -546,7 +546,10 @@ summary:hover{
     }
 }
 
-
+.video{
+    height: 500px;
+    width: 60%;
+}
 
 
 .h1{
@@ -569,7 +572,10 @@ summary:hover{
 .our-mission p{
     width: 60%;
 }
-
+.mission-heading{
+    font-size: 80px;
+    margin-bottom: 10px;
+}
 .our-mission > div {
     display: flex;
     gap: 20px;
@@ -582,12 +588,13 @@ summary:hover{
     border-radius: 10px;
     background-color:#2083d9;
     transition: all 0.3s ease;
+
 }
 .transforming-careers:hover{
     transform: translateY(-5px);
     
 }
-.transforming-careers + .transforming-careers {
+.transforming-careers:nth-child(2) {
     background-color: #50f3d2;
     height: 70px;
 }
