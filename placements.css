@@ -93,11 +93,12 @@ nav > a:hover {
 
 .p-hero {
     text-align: right;
+    height:600px;
+    width :100%;
     padding: 150px 70px;
     background-image: url("back-img/placement.png");
     background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
+    
     color: #030529;
     margin-top: 80px;
 }
@@ -268,23 +269,30 @@ nav > a:hover {
 
     header {
         padding: 8px;
+        justify-content: center;
+        align-items: center;
     }
 
     .mlogo {
-        width: 120px;
-        height: 45px;
+        width: 112px;
+        height: 40px;
     }
 
     nav {
-        width: 100%;
-        gap: 2px;
         justify-content: center;
+        width: 100%;
+        gap:2px;
+        align-items: center;
+       
     }
 
     .nav-link {
+        justify-content: center;
+        min-width: 0;
         font-size: 12px;
         padding: 6px;
     }
+   
 
     .icon {
         width: 15px;
@@ -292,24 +300,21 @@ nav > a:hover {
         margin-right: 4px;
     }
 
-    .p-hero {
-        margin-top: 110px;
-        padding: 60px 15px;
-        text-align: center;
-        background-position: center center;
-    }
+   .p-hero {
+    height:200px;
+    width :100%;
+    background-image: url("back-img/placement.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    
+}
 
-    .p-hero h1 {
-        font-size: 26px;
-    }
-
-    .p-hero p {
-        font-size: 16px;
-    }
 
     .companies,
     .placements {
-        padding: 20px 15px;
+        text-align: left;
     }
 
     .logo-container {
@@ -323,22 +328,27 @@ nav > a:hover {
     }
 
     .stats {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
         gap: 15px;
-        padding: 20px 15px;
+        
+        margin:auto;
     }
 
     .stat-card {
         padding: 20px;
+        width:300px;
     }
 
     .student-container {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+        place-content: center;
+        margin:auto;
         gap: 20px;
     }
 
     .student-card {
-        padding: 18px;
+        
+        width:300px;
     }
 
     .student-card img {
