@@ -17,6 +17,8 @@ header{
     z-index: 1;
 }
 
+
+
 #whole{
     border: 1px solid rgb(185, 213, 246);
     width: 50px;
@@ -91,6 +93,8 @@ nav>a:hover{
     text-decoration: none;
 }
 
+
+
 .hero{
     margin-top: 80px;
     background-image: url("hero_wide.png");
@@ -115,12 +119,16 @@ nav>a:hover{
     align-items:start;
     margin-left: 2vw;
     border-radius: 40px;
-    color:white;
+    color:rgb(0, 0, 0);
     height:200px;
     width:35%;
     transition: all 0.5s ease 0s;
     margin-bottom: 10px;
     padding:10px;
+}
+
+.rv-bag{
+    background-color: white;
 }
 
 .hero-para{
