@@ -634,6 +634,20 @@ summary:hover{
     background-color: #2083d9;
 
 }
+
+.side-img{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-top: 20px;
+    margin:auto
+}
+.side-img:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
 .features{
     display: flex;
     justify-content: center;
@@ -954,6 +968,12 @@ summary:hover{
     color: #50f3d2;
 }
 
+.footer-section a {
+    text-decoration: none;
+    color: #e0e7ff;
+    transition: color 0.3s ease;
+}
+
 .footer-logos-section {
     display: flex;
     justify-content: center;
@@ -962,8 +982,8 @@ summary:hover{
 }
 
 .footer-logos-section div {
-    width: 100px;
-    min-height: 120px;
+    width: 140px;
+    height: 170px;
     background-color: #034986;
     margin: 10px;
     padding: 10px;
